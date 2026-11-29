@@ -11,8 +11,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,pytorch,js,ts,react,nodejs,electron,sqlite,docker,git&amp;theme=dark">
-    <img src="https://skillicons.dev/icons?i=python,pytorch,js,ts,react,nodejs,electron,sqlite,docker,git&amp;theme=light" height="40" alt="Used across these repositories: Python, PyTorch, JavaScript, TypeScript, React, Node.js, Electron, SQLite, Docker and Git.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cpytorch%2Cjs%2Cts%2Creact%2Cnodejs%2Celectron%2Csqlite%2Cdocker%2Cgit&amp;theme=dark">
+    <img src="https://skillicons.dev/icons?i=python%2Cpytorch%2Cjs%2Cts%2Creact%2Cnodejs%2Celectron%2Csqlite%2Cdocker%2Cgit&amp;theme=light" height="40" alt="Used across these repositories: Python, PyTorch, JavaScript, TypeScript, React, Node.js, Electron, SQLite, Docker and Git.">
   </picture>
 </p>
 
