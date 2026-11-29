@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Dias Konyspayev — knspvd98. Selected software, research and interactive learning projects.">
+  <img src="assets/header-light.svg" width="100%" alt="Dias Konyspayev — Master’s student.">
 </picture>
 
 <p align="center">
@@ -16,7 +16,7 @@
   </picture>
 </p>
 
-## Selected projects
+## Projects
 
 <img src="assets/aquaops.svg" width="100%" alt="AquaOps — water utility operations for desktop, browser and mobile.">
 
@@ -29,17 +29,15 @@
   <img src="https://img.shields.io/badge/React_Native-24667a?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React Native">
 </p>
 
-<sub>The repository is being prepared for public release.</sub>
-
 <br><br>
 
 <table>
 <tr>
 <td width="42%" align="center">
-<a href="https://github.com/knspvd98/phystta-cxr"><img src="https://raw.githubusercontent.com/knspvd98/phystta-cxr/main/docs/assets/architecture.png" width="340" alt="PhysTTA study design: technical image shifts, reliability assessment and decision policies."></a>
+<a href="https://github.com/knspvd98/phystta-cxr"><img src="https://raw.githubusercontent.com/knspvd98/phystta-cxr/main/docs/assets/blur-response.png" width="340" alt="Existing PneumoniaMNIST evaluation: horizontal blur response on 624 paired test images using a pooled-pixel logistic-regression baseline."></a>
 </td>
 <td width="58%" valign="top">
-<sub>02 / MEDICAL IMAGING RESEARCH</sub>
+<sub>MEDICAL IMAGING RESEARCH</sub>
 <h3><a href="https://github.com/knspvd98/phystta-cxr">PhysTTA-CXR</a></h3>
 <p>Evaluates chest X-ray model reliability under simulated acquisition and processing shifts. Includes representation interventions, calibration and selective prediction, with patient-grouped evaluation and recorded provenance.</p>
 <p><img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/PyTorch-a34e39?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch"></p>
@@ -51,7 +49,7 @@
 <table>
 <tr>
 <td width="42%" valign="top">
-<sub>03 / ECG RESEARCH WORKBENCH</sub>
+<sub>ECG RESEARCH WORKBENCH</sub>
 <h3><a href="https://github.com/knspvd98/ecg-reliability-ptbxl">ECG Reliability PTB-XL</a></h3>
 <p>A multi-label ECG evaluation pipeline with an interactive workbench for signals, calibration, abstention, perturbations and model failures.</p>
 <p><img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/PTB--XL-596d93?style=flat-square" alt="PTB-XL"></p>
@@ -59,20 +57,19 @@
 </td>
 <td width="58%" align="center">
 <a href="https://github.com/knspvd98/ecg-reliability-ptbxl"><img src="https://raw.githubusercontent.com/knspvd98/ecg-reliability-ptbxl/main/docs/screenshots/01_signal_explorer.png" width="480" alt="ECG workbench displaying 12 synthetic leads and signal perturbation controls."></a>
-<sub>Workbench preview uses synthetic signals.</sub>
 </td>
 </tr>
 </table>
 
 <br>
 
-<sub>04 / INTERACTIVE LANGUAGE LEARNING</sub>
+<sub>INTERACTIVE LANGUAGE LEARNING</sub>
 
 ### [Kazakh for Ukrainians](https://github.com/knspvd98/kazakh-for-ukrainians)
 
 A 52-lesson Kazakh course with Ukrainian explanations, listening practice, a word-form workshop and offline audio. Progress stays in the browser and can be exported.
 
-<a href="https://knspvd98.github.io/kazakh-for-ukrainians/"><img src="https://raw.githubusercontent.com/knspvd98/kazakh-for-ukrainians/main/docs/word-workshop.png" width="100%" alt="Kazakh word-form workshop with Ukrainian explanations and interactive practice."></a>
+<a href="https://knspvd98.github.io/kazakh-for-ukrainians/"><img src="https://raw.githubusercontent.com/knspvd98/kazakh-for-ukrainians/main/docs/home.jpg" width="100%" alt="Homepage of the Kazakh course for Ukrainian speakers."></a>
 
 <p>
   <img src="https://img.shields.io/badge/React-245e73?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React">
@@ -88,5 +85,3 @@ A 52-lesson Kazakh course with Ukrainian explanations, listening practice, a wor
 | :--- | :--- |
 | Reliability and Decision Support of Artificial Intelligence in Chest Radiography under Technical Image Shifts | *Vestnik KazATK*, 2026 · [DOI ↗](https://doi.org/10.52167/1609-1817-2026-144-3-300-312) |
 | Reliability-Aware Artificial Intelligence for Multilabel Electrocardiogram Diagnosis | *Scientific Journal of Astana IT University*, 2026 · [DOI ↗](https://doi.org/10.37943/WWSQ922) |
-
-<sub>Both research repositories include work added after publication. Research software; no clinical validation.</sub>
