@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Dias Konyspayev — Master’s student.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knspvd98/knspvd98/0c97de891db4b58a7dcae67a48960969dfa00838/assets/header-dark.svg">
+  <img src="https://raw.githubusercontent.com/knspvd98/knspvd98/0c97de891db4b58a7dcae67a48960969dfa00838/assets/header-light.svg" width="100%" alt="Dias Konyspayev — Master’s student.">
 </picture>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ## Projects
 
-<img src="assets/aquaops.svg" width="100%" alt="AquaOps — water utility operations for desktop, browser and mobile.">
+<img src="https://raw.githubusercontent.com/knspvd98/knspvd98/0c97de891db4b58a7dcae67a48960969dfa00838/assets/aquaops.svg" width="100%" alt="AquaOps — water utility operations for desktop, browser and mobile.">
 
 **AquaOps** brings water utility dispatch, incidents, outages and field work into one operational workspace. Address-based intake, crew assignment, per-building restoration and shift handovers share an organization-scoped API.
 
