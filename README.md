@@ -18,9 +18,9 @@
 
 ## Projects
 
-<img src="https://raw.githubusercontent.com/knspvd98/knspvd98/0c97de891db4b58a7dcae67a48960969dfa00838/assets/aquaops.svg" width="100%" alt="AquaOps — water utility operations for desktop, browser and mobile.">
+<a href="https://github.com/knspvd98/aquaops"><img src="https://raw.githubusercontent.com/knspvd98/knspvd98/0c97de891db4b58a7dcae67a48960969dfa00838/assets/aquaops.svg" width="100%" alt="AquaOps — water utility operations for desktop, browser and mobile."></a>
 
-**AquaOps** brings water utility dispatch, incidents, outages and field work into one operational workspace. Address-based intake, crew assignment, per-building restoration and shift handovers share an organization-scoped API.
+**[AquaOps](https://github.com/knspvd98/aquaops)** brings water utility dispatch, incidents, outages and field work into one operational workspace. Address-based intake, crew assignment, per-building restoration and shift handovers share an organization-scoped API.
 
 <p>
   <img src="https://img.shields.io/badge/Electron-245c70?style=flat-square&amp;logo=electron&amp;logoColor=white" alt="Electron">
@@ -67,7 +67,7 @@
 
 ### [Kazakh for Ukrainians](https://github.com/knspvd98/kazakh-for-ukrainians)
 
-A 52-lesson Kazakh course with Ukrainian explanations, listening practice, a word-form workshop and offline audio. Progress stays in the browser and can be exported.
+A personal project for learning Kazakh through Ukrainian, with 52 lessons, listening practice, a word-form workshop and offline audio. Progress stays in the browser and can be exported.
 
 <a href="https://knspvd98.github.io/kazakh-for-ukrainians/"><img src="https://raw.githubusercontent.com/knspvd98/kazakh-for-ukrainians/main/docs/home.jpg" width="100%" alt="Homepage of the Kazakh course for Ukrainian speakers."></a>
 
