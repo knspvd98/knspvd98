@@ -31,20 +31,15 @@
 
 <br><br>
 
-<table>
-<tr>
-<td width="42%" align="center">
-<a href="https://github.com/knspvd98/phystta-cxr"><img src="https://raw.githubusercontent.com/knspvd98/phystta-cxr/main/docs/assets/blur-response.png" width="340" alt="Existing PneumoniaMNIST evaluation: horizontal blur response on 624 paired test images using a pooled-pixel logistic-regression baseline."></a>
-</td>
-<td width="58%" valign="top">
-<sub>MEDICAL IMAGING RESEARCH</sub>
-<h3><a href="https://github.com/knspvd98/phystta-cxr">PhysTTA-CXR</a></h3>
-<p>Evaluates chest X-ray model reliability under simulated acquisition and processing shifts. Includes representation interventions, calibration and selective prediction, with patient-grouped evaluation and recorded provenance.</p>
-<p><img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/PyTorch-a34e39?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch"></p>
-<a href="https://github.com/knspvd98/phystta-cxr">Repository ↗</a> · <a href="https://doi.org/10.52167/1609-1817-2026-144-3-300-312">Paper ↗</a>
-</td>
-</tr>
-</table>
+### Featured Work
+
+**PhysTTA-CXR** — Interactive evaluation workbench for physics-informed test-time adaptation on chest radiographs (paired shift inspection, nuisance probe decodability, calibration/risk–coverage, and offline provenance auditing).
+
+<a href="https://github.com/knspvd98/phystta-cxr">
+  <img src="https://raw.githubusercontent.com/knspvd98/phystta-cxr/main/docs/assets/technical-shifts.png" alt="PhysTTA-CXR — Technical shifts workbench" width="100%" />
+</a>
+
+[Repository](https://github.com/knspvd98/phystta-cxr) · [Live Workbench](https://knspvd98.github.io/phystta-cxr/)
 
 <table>
 <tr>
