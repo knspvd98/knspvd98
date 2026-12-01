@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="AquaOps — water utility operations. Desktop, browser and mobile.">
-<rect width="1200" height="230" rx="14" fill="#122c39"/>
-<path d="M0 224H1200" stroke="#55c0bb" stroke-width="6"/>
-<g font-family="Arial, Helvetica, sans-serif"><text x="38" y="42" font-size="13" letter-spacing="3" fill="#92c7cd">WATER UTILITY OPERATIONS</text><text x="34" y="116" font-size="62" letter-spacing="-2" font-weight="700" fill="#fff">AquaOps</text><text x="38" y="158" font-size="23" fill="#c6e0e4">Water utility operations</text><text x="38" y="199" font-size="14" letter-spacing="2" fill="#83b0bc">DESKTOP  /  BROWSER  /  MOBILE</text></g>
-<g fill="none" stroke="#365764" stroke-width="2"><path d="M774 36v158m70-168v172m74-158v156m74-172v180m76-168v164m70-172v180"/><path d="M734 72h422m-422 48h422m-422 52h422"/></g>
-<path d="M760 172h84v-52h148V72h143" fill="none" stroke="#5fc9c3" stroke-width="4"/>
-<g fill="#122c39" stroke="#5fc9c3" stroke-width="4"><circle cx="760" cy="172" r="8"/><circle cx="844" cy="120" r="8"/><circle cx="992" cy="72" r="8"/><circle cx="1135" cy="72" r="8"/></g></svg>

@@ -18,7 +18,7 @@
 
 ## Projects
 
-<a href="https://github.com/knspvd98/aquaops"><img src="https://raw.githubusercontent.com/knspvd98/knspvd98/0c97de891db4b58a7dcae67a48960969dfa00838/assets/aquaops.svg" width="100%" alt="AquaOps — water utility operations for desktop, browser and mobile."></a>
+<a href="https://github.com/knspvd98/aquaops"><img src="assets/aquaops-header.jpg" width="100%" alt="AquaOps — water utility dispatch, outages and field operations."></a>
 
 **[AquaOps](https://github.com/knspvd98/aquaops)** brings water utility dispatch, incidents, outages and field work into one operational workspace. Address-based intake, crew assignment, per-building restoration and shift handovers share an organization-scoped API.
 
