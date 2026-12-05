@@ -20,9 +20,15 @@
 
 ## Research Systems
 
-<a href="https://github.com/knspvd98/phystta-cxr"><img src="assets/phystta-header.jpg" width="100%" alt="PhysTTA-CXR — Chest X-ray reliability under acquisition and image shifts"></a>
+<sub>CHEST RADIOGRAPHY · ACQUISITION SHIFTS &amp; SAFETY POLICY</sub>
 
-**[PhysTTA-CXR](https://github.com/knspvd98/phystta-cxr)** — Physics-informed acquisition-shift benchmarking, soft task-preserving representation erasure, and expected-harm safety routing for chest radiography, paired with an interactive browser workbench and reproducible GPU pipelines.
+### [PhysTTA-CXR](https://github.com/knspvd98/phystta-cxr)
+
+Interactive evaluation workbench and PyTorch pipeline for chest X-ray reliability under physics-informed technical shifts — covering paired shift inspection, soft task-preserving representation erasure, and expected-harm safety routing.
+
+<a href="https://knspvd98.github.io/phystta-cxr/">
+  <img src="assets/phystta-workbench.png" width="100%" alt="PhysTTA-CXR workbench comparing clean and shifted chest radiographs with AUROC curves">
+</a>
 
 <p>
   <img src="https://img.shields.io/badge/PyTorch-c94a38?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch">
@@ -30,19 +36,19 @@
   <img src="https://img.shields.io/badge/Safety_Policy-5a4c78?style=flat-square" alt="Safety Policy">
 </p>
 
-[Repository ↗](https://github.com/knspvd98/phystta-cxr) · [Live Workbench ↗](https://knspvd98.github.io/phystta-cxr/) · [Paper (DOI) ↗](https://doi.org/10.52167/1609-1817-2026-144-3-300-312)
-
-<details>
-<summary>Preview workbench</summary>
-<br>
-<a href="https://knspvd98.github.io/phystta-cxr/"><img src="assets/phystta-workbench.png" width="100%" alt="PhysTTA-CXR interactive workbench showing technical shifts and AUROC curves"></a>
-</details>
+[Repository ↗](https://github.com/knspvd98/phystta-cxr) · [Live Workbench ↗](https://knspvd98.github.io/phystta-cxr/) · [Paper (Vestnik KazATK, 2026) ↗](https://doi.org/10.52167/1609-1817-2026-144-3-300-312)
 
 <br>
 
-<a href="https://github.com/knspvd98/ecg-reliability-ptbxl"><img src="assets/ecg-reliability-header.jpg" width="100%" alt="ECG Reliability PTB-XL — calibration, abstention, and robustness workbench"></a>
+<sub>12-LEAD ELECTROCARDIOGRAPHY · CALIBRATION &amp; ABSTENTION</sub>
 
-**[ECG Reliability PTB-XL](https://github.com/knspvd98/ecg-reliability-ptbxl)** — Reliability-aware multilabel 12-lead ECG diagnosis on PTB-XL featuring post-hoc calibration, complete-missing-lead input gating, selective abstention, perturbation stress testing, and an interactive signal workbench.
+### [ECG Reliability PTB-XL](https://github.com/knspvd98/ecg-reliability-ptbxl)
+
+Multilabel 12-lead ECG evaluation pipeline and interactive signal workbench on PTB-XL — built for post-hoc calibration, complete-missing-lead input gating, selective abstention, and waveform perturbation stress tests.
+
+<a href="https://github.com/knspvd98/ecg-reliability-ptbxl">
+  <img src="assets/ecg-workbench.png" width="100%" alt="ECG Reliability PTB-XL workbench displaying 12 clinical ECG leads and perturbation controls">
+</a>
 
 <p>
   <img src="https://img.shields.io/badge/PyTorch-c94a38?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch">
@@ -50,21 +56,19 @@
   <img src="https://img.shields.io/badge/12--Lead_ECG-3b4d61?style=flat-square" alt="12-Lead ECG">
 </p>
 
-[Repository ↗](https://github.com/knspvd98/ecg-reliability-ptbxl) · [Paper (DOI) ↗](https://doi.org/10.37943/WWSQ922)
-
-<details>
-<summary>Preview workbench</summary>
-<br>
-<a href="https://github.com/knspvd98/ecg-reliability-ptbxl"><img src="assets/ecg-workbench.png" width="100%" alt="ECG Reliability workbench showing 12-lead ECG traces and perturbation controls"></a>
-</details>
+[Repository ↗](https://github.com/knspvd98/ecg-reliability-ptbxl) · [Paper (SJ-AITU, 2026) ↗](https://doi.org/10.37943/WWSQ922)
 
 ---
 
 ## Operational & Interactive Systems
 
-<a href="https://github.com/knspvd98/aquaops"><img src="assets/aquaops-header.jpg" width="100%" alt="AquaOps — water utility dispatch, outages, and field operations"></a>
+<sub>WATER UTILITY OPERATIONS · DESKTOP, MOBILE &amp; GIS</sub>
 
-**[AquaOps](https://github.com/knspvd98/aquaops)** — Open, vendor-neutral water utility operations platform uniting address-based dispatch, outage tracking, crew mobile workflows, per-building restoration, and GIS network layers over an organization-scoped REST API.
+<a href="https://github.com/knspvd98/aquaops">
+  <img src="assets/aquaops-banner.jpg" width="100%" alt="AquaOps — water utility dispatch, outages, and municipal pipeline operations">
+</a>
+
+**[AquaOps](https://github.com/knspvd98/aquaops)** — Vendor-neutral operations workspace uniting address-based dispatch, outage tracking, crew mobile workflows, per-building restoration, and GIS network layers over an organization-scoped REST API.
 
 <p>
   <img src="https://img.shields.io/badge/Electron-245c70?style=flat-square&amp;logo=electron&amp;logoColor=white" alt="Electron">
@@ -76,16 +80,22 @@
 [Repository ↗](https://github.com/knspvd98/aquaops)
 
 <details>
-<summary>Architecture overview</summary>
+<summary>System architecture</summary>
 <br>
-<a href="https://github.com/knspvd98/aquaops"><img src="assets/aquaops-overview.jpg" width="100%" alt="AquaOps system architecture diagram"></a>
+<a href="https://github.com/knspvd98/aquaops"><img src="assets/aquaops-overview.jpg" width="100%" alt="AquaOps architecture diagram"></a>
 </details>
 
 <br>
 
-<a href="https://knspvd98.github.io/kazakh-for-ukrainians/"><img src="assets/kazakh-header.jpg" width="100%" alt="Kazakh for Ukrainians — 52-lesson interactive Kazakh course with listening practice and word workshop"></a>
+<sub>INTERACTIVE LANGUAGE COURSE</sub>
 
-**[Kazakh for Ukrainians](https://github.com/knspvd98/kazakh-for-ukrainians)** — Self-paced interactive course for learning Kazakh through Ukrainian with 52 lessons, listening practice, an agglutinative word-form workshop, and offline audio. Progress stays local in the browser with export support.
+### [Kazakh for Ukrainians](https://github.com/knspvd98/kazakh-for-ukrainians)
+
+Self-paced course for learning Kazakh through Ukrainian with 52 lessons, listening practice, an agglutinative word-form workshop, and offline audio. Progress stays local in the browser with export support.
+
+<a href="https://knspvd98.github.io/kazakh-for-ukrainians/">
+  <img src="assets/kazakh-home.jpg" width="100%" alt="Homepage of Kazakh for Ukrainians interactive language course">
+</a>
 
 <p>
   <img src="https://img.shields.io/badge/React-245e73?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React">
@@ -94,12 +104,6 @@
 </p>
 
 [Open course ↗](https://knspvd98.github.io/kazakh-for-ukrainians/) · [Repository ↗](https://github.com/knspvd98/kazakh-for-ukrainians)
-
-<details>
-<summary>Preview interface</summary>
-<br>
-<a href="https://knspvd98.github.io/kazakh-for-ukrainians/"><img src="assets/kazakh-home.jpg" width="100%" alt="Homepage of the Kazakh course for Ukrainian speakers"></a>
-</details>
 
 ---
 
