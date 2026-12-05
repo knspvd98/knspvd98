@@ -83,24 +83,23 @@
 
 <br>
 
-<table>
-<tr>
-<td width="46%" valign="top">
-<sub>INTERACTIVE LANGUAGE LEARNING</sub>
-<h3><a href="https://github.com/knspvd98/kazakh-for-ukrainians">Kazakh for Ukrainians</a></h3>
-<p>Self-paced course for learning Kazakh through Ukrainian with 52 lessons, listening practice, a word-form workshop, and offline audio. Progress stays local in the browser with export support.</p>
+<a href="https://knspvd98.github.io/kazakh-for-ukrainians/"><img src="assets/kazakh-header.jpg" width="100%" alt="Kazakh for Ukrainians — 52-lesson interactive Kazakh course with listening practice and word workshop"></a>
+
+**[Kazakh for Ukrainians](https://github.com/knspvd98/kazakh-for-ukrainians)** — Self-paced interactive course for learning Kazakh through Ukrainian with 52 lessons, listening practice, an agglutinative word-form workshop, and offline audio. Progress stays local in the browser with export support.
+
 <p>
   <img src="https://img.shields.io/badge/React-245e73?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React">
   <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Vite-66549b?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite">
 </p>
-<a href="https://knspvd98.github.io/kazakh-for-ukrainians/">Open course ↗</a> · <a href="https://github.com/knspvd98/kazakh-for-ukrainians">Repository ↗</a>
-</td>
-<td width="54%" align="center" valign="middle">
-<a href="https://knspvd98.github.io/kazakh-for-ukrainians/"><img src="https://raw.githubusercontent.com/knspvd98/kazakh-for-ukrainians/main/docs/home.jpg" width="100%" alt="Homepage of the Kazakh course for Ukrainian speakers"></a>
-</td>
-</tr>
-</table>
+
+[Open course ↗](https://knspvd98.github.io/kazakh-for-ukrainians/) · [Repository ↗](https://github.com/knspvd98/kazakh-for-ukrainians)
+
+<details>
+<summary>Preview interface</summary>
+<br>
+<a href="https://knspvd98.github.io/kazakh-for-ukrainians/"><img src="assets/kazakh-home.jpg" width="100%" alt="Homepage of the Kazakh course for Ukrainian speakers"></a>
+</details>
 
 ---
 
