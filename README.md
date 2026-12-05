@@ -21,7 +21,7 @@
 ## Research Systems
 
 <a href="https://github.com/knspvd98/phystta-cxr">
-  <img src="assets/phystta-hero.jpg" width="100%" alt="PhysTTA-CXR — Chest radiography acquisition shifts, soft representation erasure, and expected-harm safety routing">
+  <img src="assets/phystta-v2.jpg" width="100%" alt="PhysTTA-CXR — Chest radiography acquisition shifts, soft representation erasure, and expected-harm safety routing">
 </a>
 
 **[PhysTTA-CXR](https://github.com/knspvd98/phystta-cxr)** — Physics-informed acquisition-shift evaluation, soft task-preserving representation erasure, and expected-harm safety routing for chest radiographs, paired with an interactive browser workbench and reproducible GPU pipelines.
@@ -37,7 +37,7 @@
 <br>
 
 <a href="https://github.com/knspvd98/ecg-reliability-ptbxl">
-  <img src="assets/ecg-hero.jpg" width="100%" alt="ECG Reliability PTB-XL — Post-hoc calibration, missing-lead gating, and selective abstention workbench">
+  <img src="assets/ecg-v2.jpg" width="100%" alt="ECG Reliability PTB-XL — Post-hoc calibration, missing-lead gating, and selective abstention workbench">
 </a>
 
 **[ECG Reliability PTB-XL](https://github.com/knspvd98/ecg-reliability-ptbxl)** — Reliability-aware multilabel 12-lead ECG diagnosis on PTB-XL featuring post-hoc calibration, complete-missing-lead input gating, selective abstention, perturbation stress testing, and an interactive signal workbench.
@@ -72,7 +72,7 @@
 <br>
 
 <a href="https://knspvd98.github.io/kazakh-for-ukrainians/">
-  <img src="assets/kazakh-hero.jpg" width="100%" alt="Kazakh for Ukrainians — 52-lesson interactive Kazakh course with offline audio and word workshop">
+  <img src="assets/kazakh-v2.jpg" width="100%" alt="Kazakh for Ukrainians — 52-lesson interactive Kazakh course with offline audio and word workshop">
 </a>
 
 **[Kazakh for Ukrainians](https://github.com/knspvd98/kazakh-for-ukrainians)** — Self-paced interactive course for learning Kazakh through Ukrainian with 52 lessons, listening practice, an agglutinative word-form workshop, and offline audio. Progress stays local in the browser with export support.
