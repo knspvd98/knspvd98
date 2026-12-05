@@ -72,7 +72,7 @@
 <br>
 
 <a href="https://knspvd98.github.io/kazakh-for-ukrainians/">
-  <img src="assets/kazakh-v2.jpg" width="100%" alt="Kazakh for Ukrainians — 52-lesson interactive Kazakh course with offline audio and word workshop">
+  <img src="assets/kazakh-v3.jpg" width="100%" alt="Kazakh for Ukrainians — 52-lesson interactive Kazakh course with offline audio and word workshop">
 </a>
 
 **[Kazakh for Ukrainians](https://github.com/knspvd98/kazakh-for-ukrainians)** — Self-paced interactive course for learning Kazakh through Ukrainian with 52 lessons, listening practice, an agglutinative word-form workshop, and offline audio. Progress stays local in the browser with export support.
