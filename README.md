@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knspvd98/knspvd98/0c97de891db4b58a7dcae67a48960969dfa00838/assets/header-dark.svg">
-  <img src="https://raw.githubusercontent.com/knspvd98/knspvd98/0c97de891db4b58a7dcae67a48960969dfa00838/assets/header-light.svg" width="100%" alt="Dias Konyspayev — Master’s student.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Dias Konyspayev — Master’s student · Reliability-Aware Medical AI & Operational Systems">
 </picture>
 
 <p align="center">
@@ -12,15 +12,59 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cpytorch%2Cjs%2Cts%2Creact%2Cnodejs%2Celectron%2Csqlite%2Cdocker%2Cgit&amp;theme=dark">
-    <img src="https://skillicons.dev/icons?i=python%2Cpytorch%2Cjs%2Cts%2Creact%2Cnodejs%2Celectron%2Csqlite%2Cdocker%2Cgit&amp;theme=light" height="40" alt="Used across these repositories: Python, PyTorch, JavaScript, TypeScript, React, Node.js, Electron, SQLite, Docker and Git.">
+    <img src="https://skillicons.dev/icons?i=python%2Cpytorch%2Cjs%2Cts%2Creact%2Cnodejs%2Celectron%2Csqlite%2Cdocker%2Cgit&amp;theme=light" height="36" alt="Python, PyTorch, JavaScript, TypeScript, React, Node.js, Electron, SQLite, Docker, and Git">
   </picture>
 </p>
 
-## Projects
+---
 
-<a href="https://github.com/knspvd98/aquaops"><img src="assets/aquaops-header.jpg" width="100%" alt="AquaOps — water utility dispatch, outages and field operations."></a>
+## Research Systems
 
-**[AquaOps](https://github.com/knspvd98/aquaops)** brings water utility dispatch, incidents, outages and field work into one operational workspace. Address-based intake, crew assignment, per-building restoration and shift handovers share an organization-scoped API.
+<a href="https://github.com/knspvd98/phystta-cxr"><img src="assets/phystta-header.jpg" width="100%" alt="PhysTTA-CXR — Chest X-ray reliability under acquisition and image shifts"></a>
+
+**[PhysTTA-CXR](https://github.com/knspvd98/phystta-cxr)** — Physics-informed acquisition-shift benchmarking, soft task-preserving representation erasure, and expected-harm safety routing for chest radiography, paired with an interactive browser workbench and reproducible GPU pipelines.
+
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-c94a38?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Chest_X--Ray-3b4d61?style=flat-square" alt="Chest X-Ray">
+  <img src="https://img.shields.io/badge/Safety_Policy-5a4c78?style=flat-square" alt="Safety Policy">
+</p>
+
+[Repository ↗](https://github.com/knspvd98/phystta-cxr) · [Live Workbench ↗](https://knspvd98.github.io/phystta-cxr/) · [Paper (DOI) ↗](https://doi.org/10.52167/1609-1817-2026-144-3-300-312)
+
+<details>
+<summary>Preview workbench</summary>
+<br>
+<a href="https://knspvd98.github.io/phystta-cxr/"><img src="assets/phystta-workbench.png" width="100%" alt="PhysTTA-CXR interactive workbench showing technical shifts and AUROC curves"></a>
+</details>
+
+<br>
+
+<a href="https://github.com/knspvd98/ecg-reliability-ptbxl"><img src="assets/ecg-reliability-header.jpg" width="100%" alt="ECG Reliability PTB-XL — calibration, abstention, and robustness workbench"></a>
+
+**[ECG Reliability PTB-XL](https://github.com/knspvd98/ecg-reliability-ptbxl)** — Reliability-aware multilabel 12-lead ECG diagnosis on PTB-XL featuring post-hoc calibration, complete-missing-lead input gating, selective abstention, perturbation stress testing, and an interactive signal workbench.
+
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-c94a38?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/PTB--XL-2f5c94?style=flat-square" alt="PTB-XL">
+  <img src="https://img.shields.io/badge/12--Lead_ECG-3b4d61?style=flat-square" alt="12-Lead ECG">
+</p>
+
+[Repository ↗](https://github.com/knspvd98/ecg-reliability-ptbxl) · [Paper (DOI) ↗](https://doi.org/10.37943/WWSQ922)
+
+<details>
+<summary>Preview workbench</summary>
+<br>
+<a href="https://github.com/knspvd98/ecg-reliability-ptbxl"><img src="assets/ecg-workbench.png" width="100%" alt="ECG Reliability workbench showing 12-lead ECG traces and perturbation controls"></a>
+</details>
+
+---
+
+## Operational & Interactive Systems
+
+<a href="https://github.com/knspvd98/aquaops"><img src="assets/aquaops-header.jpg" width="100%" alt="AquaOps — water utility dispatch, outages, and field operations"></a>
+
+**[AquaOps](https://github.com/knspvd98/aquaops)** — Open, vendor-neutral water utility operations platform uniting address-based dispatch, outage tracking, crew mobile workflows, per-building restoration, and GIS network layers over an organization-scoped REST API.
 
 <p>
   <img src="https://img.shields.io/badge/Electron-245c70?style=flat-square&amp;logo=electron&amp;logoColor=white" alt="Electron">
@@ -29,54 +73,40 @@
   <img src="https://img.shields.io/badge/React_Native-24667a?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React Native">
 </p>
 
-<br><br>
+[Repository ↗](https://github.com/knspvd98/aquaops)
 
-### Featured Work
-
-**PhysTTA-CXR** — Interactive evaluation workbench for physics-informed test-time adaptation on chest radiographs (paired shift inspection, nuisance probe decodability, calibration/risk–coverage, and offline provenance auditing).
-
-<a href="https://github.com/knspvd98/phystta-cxr">
-  <img src="https://raw.githubusercontent.com/knspvd98/phystta-cxr/main/docs/assets/technical-shifts.png" alt="PhysTTA-CXR — Technical shifts workbench" width="100%" />
-</a>
-
-[Repository](https://github.com/knspvd98/phystta-cxr) · [Live Workbench](https://knspvd98.github.io/phystta-cxr/)
-
-<table>
-<tr>
-<td width="42%" valign="top">
-<sub>ECG RESEARCH WORKBENCH</sub>
-<h3><a href="https://github.com/knspvd98/ecg-reliability-ptbxl">ECG Reliability PTB-XL</a></h3>
-<p>A multi-label ECG evaluation pipeline with an interactive workbench for signals, calibration, abstention, perturbations and model failures.</p>
-<p><img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/PTB--XL-596d93?style=flat-square" alt="PTB-XL"></p>
-<a href="https://github.com/knspvd98/ecg-reliability-ptbxl">Repository ↗</a> · <a href="https://doi.org/10.37943/WWSQ922">Paper ↗</a>
-</td>
-<td width="58%" align="center">
-<a href="https://github.com/knspvd98/ecg-reliability-ptbxl"><img src="https://raw.githubusercontent.com/knspvd98/ecg-reliability-ptbxl/main/docs/screenshots/01_signal_explorer.png" width="480" alt="ECG workbench displaying 12 synthetic leads and signal perturbation controls."></a>
-</td>
-</tr>
-</table>
+<details>
+<summary>Architecture overview</summary>
+<br>
+<a href="https://github.com/knspvd98/aquaops"><img src="assets/aquaops-overview.jpg" width="100%" alt="AquaOps system architecture diagram"></a>
+</details>
 
 <br>
 
+<table>
+<tr>
+<td width="46%" valign="top">
 <sub>INTERACTIVE LANGUAGE LEARNING</sub>
-
-### [Kazakh for Ukrainians](https://github.com/knspvd98/kazakh-for-ukrainians)
-
-A personal project for learning Kazakh through Ukrainian, with 52 lessons, listening practice, a word-form workshop and offline audio. Progress stays in the browser and can be exported.
-
-<a href="https://knspvd98.github.io/kazakh-for-ukrainians/"><img src="https://raw.githubusercontent.com/knspvd98/kazakh-for-ukrainians/main/docs/home.jpg" width="100%" alt="Homepage of the Kazakh course for Ukrainian speakers."></a>
-
+<h3><a href="https://github.com/knspvd98/kazakh-for-ukrainians">Kazakh for Ukrainians</a></h3>
+<p>Self-paced course for learning Kazakh through Ukrainian with 52 lessons, listening practice, a word-form workshop, and offline audio. Progress stays local in the browser with export support.</p>
 <p>
   <img src="https://img.shields.io/badge/React-245e73?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React">
   <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Vite-66549b?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite">
 </p>
+<a href="https://knspvd98.github.io/kazakh-for-ukrainians/">Open course ↗</a> · <a href="https://github.com/knspvd98/kazakh-for-ukrainians">Repository ↗</a>
+</td>
+<td width="54%" align="center" valign="middle">
+<a href="https://knspvd98.github.io/kazakh-for-ukrainians/"><img src="https://raw.githubusercontent.com/knspvd98/kazakh-for-ukrainians/main/docs/home.jpg" width="100%" alt="Homepage of the Kazakh course for Ukrainian speakers"></a>
+</td>
+</tr>
+</table>
 
-[Open the course ↗](https://knspvd98.github.io/kazakh-for-ukrainians/) · [Repository ↗](https://github.com/knspvd98/kazakh-for-ukrainians)
+---
 
 ## Publications
 
-| Study | Publication |
+| Study | Venue & Links |
 | :--- | :--- |
-| Reliability and Decision Support of Artificial Intelligence in Chest Radiography under Technical Image Shifts | *Vestnik KazATK*, 2026 · [DOI ↗](https://doi.org/10.52167/1609-1817-2026-144-3-300-312) |
-| Reliability-Aware Artificial Intelligence for Multilabel Electrocardiogram Diagnosis | *Scientific Journal of Astana IT University*, 2026 · [DOI ↗](https://doi.org/10.37943/WWSQ922) |
+| Reliability and Decision Support of Artificial Intelligence in Chest Radiography under Technical Image Shifts | *Vestnik KazATK*, 2026 · [DOI ↗](https://doi.org/10.52167/1609-1817-2026-144-3-300-312) · [Code ↗](https://github.com/knspvd98/phystta-cxr) |
+| Reliability-Aware Artificial Intelligence for Multilabel Electrocardiogram Diagnosis | *Scientific Journal of Astana IT University*, 2026 · [DOI ↗](https://doi.org/10.37943/WWSQ922) · [Code ↗](https://github.com/knspvd98/ecg-reliability-ptbxl) |
