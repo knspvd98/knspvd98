@@ -50,6 +50,38 @@
 
 [Repository ↗](https://github.com/knspvd98/ecg-reliability-ptbxl) · [Paper (SJ-AITU, 2026) ↗](https://doi.org/10.37943/WWSQ922)
 
+<br>
+
+<a href="https://knspvd98.github.io/kz-fogcast/">
+  <img src="assets/kz-fogcast-banner.jpg" width="100%" alt="kz-fogcast — Calibrated hourly fog and low-ceiling probabilities from GFS, ECMWF IFS, and live METAR">
+</a>
+
+**[kz-fogcast](https://github.com/knspvd98/kz-fogcast)** — Calibrated hourly fog, low-visibility, and low-ceiling (`CAT-LOW`, `LIFR`, `IFR`) probabilities across 19 Kazakhstan airports combining `NOAA GFS`, `ECMWF IFS` ensembles, and live `METAR/SPECI` reports, paired with a live dashboard and the append-only [`kz-taf-logger`](https://github.com/knspvd98/kz-taf-logger) for prospective TAF verification.
+
+<p>
+  <img src="https://img.shields.io/badge/LightGBM-3b6e5c?style=flat-square" alt="LightGBM">
+  <img src="https://img.shields.io/badge/GFS_%2B_ECMWF_IFS-2f5c94?style=flat-square" alt="GFS + ECMWF IFS">
+  <img src="https://img.shields.io/badge/Aviation_Weather-3b4d61?style=flat-square" alt="Aviation Weather">
+</p>
+
+[Live Dashboard ↗](https://knspvd98.github.io/kz-fogcast/) · [Repository ↗](https://github.com/knspvd98/kz-fogcast) · [Logger ↗](https://github.com/knspvd98/kz-taf-logger) · [Dataset (Zenodo) ↗](https://doi.org/10.5281/zenodo.25754041)
+
+<br>
+
+<a href="https://github.com/knspvd98/crestguard">
+  <img src="assets/crestguard-banner.jpg" width="100%" alt="CrestGuard — Sentinel-1 SBAS InSAR screening and forensic validation for embankment dams and tailings">
+</a>
+
+**[CrestGuard](https://github.com/knspvd98/crestguard)** — Reproducible Sentinel-1 SBAS InSAR evaluation pipeline for embankment dams and tailings facilities, covering length-matched US benchmarking, pair-graph variance normalization (`M2`/`M4`), strictly pre-event short-lead screening, and verified-polygon forensic checks.
+
+<p>
+  <img src="https://img.shields.io/badge/Sentinel--1-3b4d61?style=flat-square" alt="Sentinel-1">
+  <img src="https://img.shields.io/badge/SBAS_InSAR-3b7f8c?style=flat-square" alt="SBAS InSAR">
+  <img src="https://img.shields.io/badge/Dam_Safety-8c5340?style=flat-square" alt="Dam Safety">
+</p>
+
+[Repository ↗](https://github.com/knspvd98/crestguard) · [Project Page ↗](https://knspvd98.github.io/crestguard/)
+
 ---
 
 ## Operational & Interactive Systems
