@@ -53,10 +53,10 @@
 <br>
 
 <a href="https://knspvd98.github.io/kz-fogcast/">
-  <img src="assets/kz-fogcast-banner.jpg" width="100%" alt="kz-fogcast — Calibrated hourly fog and low-ceiling probabilities from GFS, ECMWF IFS, and live METAR">
+  <img src="assets/kz-fogcast-banner.jpg" width="100%" alt="Airport Visibility Forecast — Calibrated hourly fog and low-ceiling probabilities from GFS, ECMWF IFS, and live METAR">
 </a>
 
-**[kz-fogcast](https://github.com/knspvd98/kz-fogcast)** — Calibrated hourly fog, low-visibility, and low-ceiling (`CAT-LOW`, `LIFR`, `IFR`) probabilities across 19 Kazakhstan airports combining `NOAA GFS`, `ECMWF IFS` ensembles, and live `METAR/SPECI` reports, paired with a live dashboard and the append-only [`kz-taf-logger`](https://github.com/knspvd98/kz-taf-logger) for prospective TAF verification.
+**[Airport Visibility Forecast](https://github.com/knspvd98/kz-fogcast)** — Calibrated hourly fog, low-visibility, and low-ceiling (`CAT-LOW`, `LIFR`, `IFR`) probabilities across 19 Kazakhstan airports combining `NOAA GFS`, `ECMWF IFS` ensembles, and live `METAR/SPECI` reports, paired with a live dashboard and the append-only [`kz-taf-logger`](https://github.com/knspvd98/kz-taf-logger) for prospective TAF verification.
 
 <p>
   <img src="https://img.shields.io/badge/LightGBM-3b6e5c?style=flat-square" alt="LightGBM">
