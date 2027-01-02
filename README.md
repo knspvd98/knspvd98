@@ -80,7 +80,7 @@
   <img src="https://img.shields.io/badge/Dam_Safety-8c5340?style=flat-square" alt="Dam Safety">
 </p>
 
-[Repository ↗](https://github.com/knspvd98/crestguard) · [Project Page ↗](https://knspvd98.github.io/crestguard/)
+[Repository ↗](https://github.com/knspvd98/crestguard)
 
 ---
 
